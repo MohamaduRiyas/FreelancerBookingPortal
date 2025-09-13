@@ -1,0 +1,23 @@
+{
+  "name": "freelancer-booking-portal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A freelance meeting booking website built with React and Tailwind CSS.",
+  "scripts": {
+    "start": "vite --host",
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.24.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.2.2",
+    "vite": "^7.1.5"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Freelancer Booking Portal",
+  "description": "A sleek and modern web application for a freelancer to showcase their services and allow clients to book meetings directly. It features a clean landing page, an intuitive booking form with validation, a mock calendar view, and a theme toggle for dark/light mode.",
+  "requestFramePermissions": []
+}
